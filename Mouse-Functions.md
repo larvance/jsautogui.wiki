@@ -1,5 +1,3 @@
-# Mouse Functions
-
 To easily use the mouse:
 
 ```
