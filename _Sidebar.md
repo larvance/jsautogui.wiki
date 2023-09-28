@@ -24,3 +24,4 @@
     - [.width .height](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#width-height)
     - [.center](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#center)
     - [.includes() .contains()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#includesx-y-containsx-y)
+  - [Animation Guide](https://github.com/OguzhanUmutlu/jsautogui/wiki/Animation-Guide)
