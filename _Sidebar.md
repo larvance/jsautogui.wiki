@@ -2,9 +2,9 @@
   - Mouse
     - [.position](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#position)
     - [.x .y](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#x-y)
+    - [.getPosition()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#getpositionpoint)
+    - [.setPosition()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#setpositionx-y)
     - [.isSwapped](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#isswapped)
-    - .getPosition()
-    - .setPosition()
     - [.moveTo()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#movetox-y-duration-tween-deltatime)
     - [.moveRel()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#movereldx-dy-duration-tween-deltatime)
     - [.dragTo()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#dragtox-y-button-duration-tween-deltatime)
