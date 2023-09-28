@@ -14,11 +14,11 @@
     - [.click()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#clickbutton)
     - [.scroll()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#scrollx-y)
   - Keyboard
-    - .press()
-    - .down()
-    - .up()
-    - .write()
-    - .hotkey()
+    - [.press()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#presskey1-key2)
+    - [.down()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#downkey1-key2)
+    - [.up()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#upkey1-key2)
+    - [.write()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#writetext1-text2)
+    - [.hotkey()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#hotkeykey1-key2)
   - Screen
     - .size
     - .width .height
