@@ -1,18 +1,18 @@
 - JSAutoGUI
   - Mouse
-    - .position
-    - .x .y
-    - .isSwapped
+    - [.position](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#position)
+    - [.x .y](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#x-y)
+    - [.isSwapped](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#isswapped)
     - .getPosition()
     - .setPosition()
-    - .moveTo()
-    - .moveRel()
-    - .dragTo()
-    - .dragRel()
-    - .down()
-    - .up()
-    - .click()
-    - .scroll()
+    - [.moveTo()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#movetox-y-duration-tween-deltatime)
+    - [.moveRel()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#movereldx-dy-duration-tween-deltatime)
+    - [.dragTo()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#dragtox-y-button-duration-tween-deltatime)
+    - [.dragRel()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#dragreldx-dy-duration-tween-deltatime)
+    - [.down()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#downbutton)
+    - [.up()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#upbutton)
+    - [.click()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#clickbutton)
+    - [.scroll()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#scrollx-y)
   - Keyboard
     - .press()
     - .down()
