@@ -1,5 +1,5 @@
 - JSAutoGUI
-  - Mouse
+  - [Mouse](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions)
     - [.position](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#position)
     - [.x .y](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#x-y)
     - [.getPosition()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#getpositionpoint)
@@ -13,7 +13,7 @@
     - [.up()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#upbutton)
     - [.click()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#clickbutton)
     - [.scroll()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Mouse-Functions#scrollx-y)
-  - Keyboard
+  - [Keyboard](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions)
     - [.press()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#presskey1-key2)
     - [.down()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#downkey1-key2)
     - [.up()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#upkey1-key2)
