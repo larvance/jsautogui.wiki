@@ -11,7 +11,7 @@ jsautogui.mouse.moveTo(x, y, duration, tweenFunction, deltaTime)
 
 jsautogui.mouse.moveRel(x, y, duration, tweenFunction, deltaTime)
 
-jsautogui.mouse.dragTdo(x, y, duration, tweenFunction, deltaTime)
+jsautogui.mouse.dragTo(x, y, duration, tweenFunction, deltaTime)
 
 jsautogui.mouse.dragRel(x, y, duration, tweenFunction, deltaTime)
 ```
