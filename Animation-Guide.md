@@ -1,7 +1,5 @@
 What animations of JSAutoGUI let you to do is smoothly move/drag your mouse to a position.
 
-> In this guide `moveTo` will be used as an example.
-
 Animations have 3 arguments.
 
 1) Duration - (In milliseconds, default = 0) This is the time it takes for mouse to move from its current position to the target position.
@@ -10,6 +8,12 @@ Animations have 3 arguments.
 
 ```js
 jsautogui.mouse.moveTo(x, y, duration, tweenFunction, deltaTime)
+
+jsautogui.mouse.moveRel(x, y, duration, tweenFunction, deltaTime)
+
+jsautogui.mouse.dragTdo(x, y, duration, tweenFunction, deltaTime)
+
+jsautogui.mouse.dragRel(x, y, duration, tweenFunction, deltaTime)
 ```
 
 ## Constructing the tween function
