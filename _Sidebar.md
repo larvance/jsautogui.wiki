@@ -19,8 +19,8 @@
     - [.up()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#upkey1-key2)
     - [.write()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#writetext1-text2)
     - [.hotkey()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Keyboard-Functions#hotkeykey1-key2)
-  - Screen
-    - .size
-    - .width .height
-    - .center
-    - .includes() .contains()
+  - [Screen](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions)
+    - [.size](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#size)
+    - [.width .height](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#width-height)
+    - [.center](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#center)
+    - [.includes() .contains()](https://github.com/OguzhanUmutlu/jsautogui/wiki/Screen-Functions#includesx-y-containsx-y)
