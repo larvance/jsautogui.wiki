@@ -8,16 +8,20 @@ Animations have 3 arguments.
 2) Tween - (default = jsautogui.mouse.LinearTween) This is a function input that determines how the animation should work.
 3) DeltaTime - (default = 50) This doesn't change the visual that much unless you increase it to a number like 100. This basically determines how laggy it should be.
 
+```js
+jsautogui.mouse.moveTo(x, y, duration, tweenFunction, deltaTime)
+```
+
 ## Constructing the tween function
 
 The default linear tween as an example:
 
 ```js
 function linear(dx, dy, steps) {
-    const stepVector = {x: dx / steps, y: dy / steps};
-    return function (currentStep) {
-        jsautogui.mouse.moveRel(stepVector.x, stepVector.y);
-    };
+    const stepVector = {x: dx / steps, y: dy / steps}
+    return currentStep => {
+        jsautogui.mouse.moveRel(stepVector.x, stepVector.y)
+    }
 }
 ```
 
