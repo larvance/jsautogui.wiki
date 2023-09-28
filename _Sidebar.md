@@ -1,0 +1,26 @@
+- JSAutoGUI
+  - Mouse
+    - .position
+    - .x .y
+    - .isSwapped
+    - .getPosition()
+    - .setPosition()
+    - .moveTo()
+    - .moveRel()
+    - .dragTo()
+    - .dragRel()
+    - .down()
+    - .up()
+    - .click()
+    - .scroll()
+  - Keyboard
+    - .press()
+    - .down()
+    - .up()
+    - .write()
+    - .hotkey()
+  - Screen
+    - .size
+    - .width .height
+    - .center
+    - .includes() .contains()
