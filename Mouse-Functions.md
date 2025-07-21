@@ -187,6 +187,18 @@ mouse.click("primary") // releases the primary button depending on the mouse.isS
 mouse.click("secondary") // releases the non-primary button depending on the mouse.isSwapped. Exact code: mouse.isSwapped ? "right" : "left"
 ```
 
+## .scroll(y, x)
+
+Scrolls the mouse the given amount.
+
+```js
+// First argument is for horizontal scrolling
+// and second argument is for vertical scrolling
+mouse.scroll(100) // Scrolls down 100 pixel
+
+mouse.scroll(-100) // Scrolls right 30 pixels
+```
+
 ## .scroll(x, y)
 
 Scrolls the mouse the given amount.
