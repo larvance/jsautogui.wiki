@@ -1,42 +1,56 @@
-What animations of JSAutoGUI let you to do is smoothly move/drag your mouse to a position.
+JSAutoGUI let's you smoothly move your cursor with a smoothing function of your own.
 
-Animations have 3 arguments.
-
-1) Duration - (In milliseconds, default = 0) This is the time it takes for mouse to move from its current position to the target position.
-2) Tween - (default = jsautogui.mouse.LinearTween) This is a function input that determines how the animation should work.
-3) DeltaTime - (default = 50) This doesn't change the visual that much unless you increase it to a number like 100. This basically determines how laggy it should be.
+The default tween is the linear tween which is defined as:
 
 ```js
-jsautogui.mouse.moveTo(x, y, duration, tweenFunction, deltaTime)
-
-jsautogui.mouse.moveRel(x, y, duration, tweenFunction, deltaTime)
-
-jsautogui.mouse.dragTo(x, y, duration, tweenFunction, deltaTime)
-
-jsautogui.mouse.dragRel(x, y, duration, tweenFunction, deltaTime)
-```
-
-## Constructing the tween function
-
-The default linear tween as an example:
-
-```js
-function linear(dx, dy, steps) {
-    const stepVector = {x: dx / steps, y: dy / steps}
-    return currentStep => {
-        jsautogui.mouse.moveRel(stepVector.x, stepVector.y)
-    }
+function linear(n) {
+    return n
 }
 ```
 
-The initial arguments of a tween are:
+Here the variable `n` will go from 0 to 1 overtime, and the returned value is expected to be a smooth transition from 0 to 1.
 
-1) dx - The amount of pixels to move in the X axis.
-2) dy - The amount of pixels to move in the Y axis.
-3) steps - The amount steps the returned function will be ran.
+Here's an example of a quadratic tween with `moveRel`:
 
-The returned value of a tween function should be a function that has the argument:
+```js
+gui.mouse.moveRel(100, 100, 5000, n => n * n)
+```
 
-1) currentStep - The current step the process is in.
+This will move the mouse 100 pixels to right and down diagonally with the given quadratic smoothing function.
 
-That's all!
+Here's a list of pre-defined tweens that you can use like `gui.linear`:
+
+* `gui.linear`
+* `gui.easeInQuad`
+* `gui.easeOutQuad`
+* `gui.easeInOutQuad`
+* `gui.easeInCubic`
+* `gui.easeOutCubic`
+* `gui.easeInOutCubic`
+* `gui.easeInQuart`
+* `gui.easeOutQuart`
+* `gui.easeInOutQuart`
+* `gui.easeInQuint`
+* `gui.easeOutQuint`
+* `gui.easeInOutQuint`
+* `gui.easeInPoly`
+* `gui.easeOutPoly`
+* `gui.easeInOutPoly`
+* `gui.easeInSine`
+* `gui.easeOutSine`
+* `gui.easeInOutSine`
+* `gui.easeInExpo`
+* `gui.easeOutExpo`
+* `gui.easeInOutExpo`
+* `gui.easeInCirc`
+* `gui.easeOutCirc`
+* `gui.easeInOutCirc`
+* `gui.easeInElastic`
+* `gui.easeOutElastic`
+* `gui.easeInOutElastic`
+* `gui.easeInBack`
+* `gui.easeOutBack`
+* `gui.easeInOutBack`
+* `gui.easeInBounce`
+* `gui.easeOutBounce`
+* `gui.easeInOutBounce`
