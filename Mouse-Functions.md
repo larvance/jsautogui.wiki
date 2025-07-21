@@ -42,7 +42,7 @@ console.log(mouse.x) // 100
 console.log(mouse.y) // 200
 ```
 
-## .getPosition(point)
+## .getPosition()
 
 Gives the position of the mouse as an object which when edited sets the new position of the mouse(Editing feature is disabled if `point` argument is set to false).
 
@@ -57,11 +57,6 @@ position.y = 200
 
 console.log(position.x) // 100
 console.log(position.y) // 200
-
-const nonEditablePosition = mouse.getPosition() // This is the fastest way to get the position of the mouse
-
-console.log(nonEditablePosition.x) // 100
-console.log(nonEditablePosition.y) // 200
 ```
 
 ## .setPosition(x, y)
@@ -80,9 +75,9 @@ Checks if the mouse is flipped by the operating system. (Not available for Linux
 console.log(mouse.isSwapped) // false
 ```
 
-## .moveTo(x, y, duration, tween, deltaTime)
+## .moveTo(x, y, duration, tween)
 
-Moves the mouse to an exact position and even lets you set the duration, animation(and deltaTime, this one is for nerds).
+Moves the mouse to an exact position and even lets you set the duration and animation.
 
 Check the [Animation Guide](https://github.com/OguzhanUmutlu/jsautogui/wiki/Animation-Guide) for more information.
 
@@ -90,38 +85,52 @@ Check the [Animation Guide](https://github.com/OguzhanUmutlu/jsautogui/wiki/Anim
 mouse.moveTo(100, 200, 5000) // duration is in milliseconds, 5000ms is the equavalent of 5 seconds.
 ```
 
-## .moveRel(dx, dy, duration, tween, deltaTime)
+## .moveRel(dx, dy, duration, tween)
 
-Moves the mouse relative to itself and even lets you set the duration, animation(and deltaTime, this one is for nerds).
+Moves the mouse relative to itself and even lets you set the duration and animation.
 
 Check the [Animation Guide](https://github.com/OguzhanUmutlu/jsautogui/wiki/Animation-Guide) for more information.
 
 ```js
-mouse.moveRel(100, 200, 5000) // duration is in milliseconds, 5000ms is the equavalent of 5 seconds.
+const dx = 100
+const dy = 200
+const duration = 5000 // 5 seconds
+
+mouse.moveRel(dx, dy, duration)
 ```
 
-## .dragTo(x, y, button, duration, tween, deltaTime)
+## .dragTo(x, y, button, duration, tween)
 
-Drags the mouse to an exact position and even lets you set the duration, animation(and deltaTime, this one is for nerds).
+Drags the mouse to an exact position and even lets you set the duration and animation.
 
-The difference between `move` and `drag` is that drag first makes mouse press down, move then press up at the end.
+The difference between `move` and `drag` is that drag first pushes down the mouse, moves the mouse and then releases the mouse button.
 
 Check the [Animation Guide](https://github.com/OguzhanUmutlu/jsautogui/wiki/Animation-Guide) for more information.
 
 ```js
-mouse.dragTo(100, 200, "left", 5000) // duration is in milliseconds, 5000ms is the equavalent of 5 seconds.
+const x = 100
+const y = 200
+const button = "left" // can be "left", "right", "middle", "primary", "secondary"
+const duration = 5000 // 5 seconds
+
+mouse.dragTo(x, y, button, duration)
 ```
 
-## .dragRel(dx, dy, duration, tween, deltaTime)
+## .dragRel(dx, dy, button, duration, tween)
 
-Drags the mouse relative to itself and even lets you set the duration, animation(and deltaTime, this one is for nerds).
+Drags the mouse relative to itself and even lets you set the duration and animation.
 
-The difference between `move` and `drag` is that drag first makes mouse press down, move then press up at the end.
+The difference between `moveRel` and `dragRel` is that drag first pushes down the mouse, moves the mouse and then releases the mouse button.
 
 Check the [Animation Guide](https://github.com/OguzhanUmutlu/jsautogui/wiki/Animation-Guide) for more information.
 
 ```js
-mouse.dragRel(100, 200, "left", 5000) // duration is in milliseconds, 5000ms is the equavalent of 5 seconds.
+const dx = 100
+const dy = 200
+const button = "left" // can be "left", "right", "middle", "primary", "secondary"
+const duration = 5000 // 5 seconds
+
+mouse.dragRel(dx, dy, button, duration)
 ```
 
 ## .down(button)
@@ -183,6 +192,8 @@ mouse.click("secondary") // releases the non-primary button depending on the mou
 Scrolls the mouse the given amount.
 
 ```js
+// First argument is for horizontal scrolling
+// and second argument is for vertical scrolling
 mouse.scroll(0, -100) // Scrolls down 100 pixels
 
 mouse.scroll(30, 0) // Scrolls right 30 pixels
