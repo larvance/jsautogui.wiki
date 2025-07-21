@@ -1,6 +1,6 @@
 To easily use the screen:
 
-```
+```js
 const {screen} = jsautogui // jsautogui has to be defined
 // or
 import {screen} from "jsautogui" // modulejs
