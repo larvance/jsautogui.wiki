@@ -1,6 +1,6 @@
 To easily use the mouse:
 
-```
+```js
 const {mouse} = jsautogui // jsautogui has to be defined
 // or
 import {mouse} from "jsautogui" // modulejs
